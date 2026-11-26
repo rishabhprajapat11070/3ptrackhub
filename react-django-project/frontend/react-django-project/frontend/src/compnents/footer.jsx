@@ -76,9 +76,9 @@ export default function Footer() {
                 </a>
               </li>
               <li className="leading-relaxed">
-                3 PL MANAGEMENT INDIA PRIVATE LIMITED BSNL, 18-SOUTH TUKOGANJ, LG-31, Trade Center, Unnamed Road, Radio Colony, Indore, Indore, Madhya Pradesh, 452001
+                3 PL MANAGEMENT INDIA PRIVATE LIMITED BSNL, 18-SOUTH TUKOGANJ, LG-31, Trade Center, Unnamed Road, Radio Colony, Indore, 452001
                 <br />
-                Indore, Madhya Pradesh, India
+                Madhya Pradesh, India
               </li>
             </ul>
           </div>

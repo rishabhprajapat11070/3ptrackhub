@@ -33,7 +33,7 @@ export default function Navbar() {
             <li key={link.label}>
               <a
                 href={link.href}
-                className="text-sm font-medium text-white transition-colors hover:text-green-600"
+                className="text-sm font-medium text-black transition-colors hover:text-green-600"
               >
                 {link.label}
               </a>
@@ -44,7 +44,7 @@ export default function Navbar() {
         {/* Contact Us (far right) */}
         <a
           href="#contact"
-          className="hidden rounded-full border border-white px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-yellow-500 hover:text-white md:inline-block"
+          className="hidden rounded-full border border-white px-5 py-2 text-sm font-medium text-black transition-colors hover:bg-yellow-500 hover:text-white md:inline-block"
         >
           Contact Us
         </a>
@@ -56,7 +56,7 @@ export default function Navbar() {
           onClick={() => setOpen(!open)}
           aria-expanded={open}
           aria-label="Toggle menu"
-          className="text-white md:hidden"
+          className="text-black md:hidden"
         >
           <svg className="h-6 w-6 " fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
             {open ? (
@@ -77,7 +77,7 @@ export default function Navbar() {
                 <a
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="text-base font-medium text-white hover:text-yellow-400"
+                  className="text-base font-medium text-black hover:text-yellow-400"
                 >
                   {link.label}
                 </a>

@@ -44,7 +44,7 @@ const BRANDS = [
     logo:"https://www.3pltechhub.com/media-storage/logo/69e3430e4147f---3pl-logo-png.png",
     mark: "TE",
     text: "Technology solutions and software from the same team. Replace this line with a short description of what Tech Hub offers.",
-    primary: { label: "Visit website", url: "https://your-tech-hub-link.com" },
+    primary: { label: "Visit website", url: "https://www.3pltechhub.com/" },
     secondary: { label: "Contact us", url: "https://your-tech-hub-link.com/contact" },
   },
   {
